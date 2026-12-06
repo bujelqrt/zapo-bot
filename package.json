@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp bot",
+  "version": "1.0.0",
+  "description": "whatsapp bot made using js and zapo library",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["whatsapp", "bot", "javascript", "zapo", "furrys"],
+  "author": "wolep",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@zapo-js/media-utils": "^1.0.0",
+    "@zapo-js/store-sqlite": "^1.2.0",
+    "better-sqlite3": "^13.0.3",
+    "file-type": "^22.0.2",
+    "sharp": "^0.35.4",
+    "ws": "^8.21.3",
+    "zapo-js": "^1.8.2"
+  },
+  "allowScripts": {
+    "better-sqlite3@13.0.3": true,
+    "zapo-js@1.8.2": true
+  }
+}

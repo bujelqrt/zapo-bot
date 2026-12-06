@@ -1,0 +1,9 @@
+node_modules/
+.env
+.auth/
+.temp/
+data/*.db
+data/*.db-*
+data/*.sqlite*
+freebuff-chat-*.md
+*.log
